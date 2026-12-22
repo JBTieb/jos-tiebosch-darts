@@ -257,4 +257,5 @@ window.PRIZES = [
   {"nr": 252, "date": "2025-09-14", "place": 5, "venue": "Café Sport", "event": "Zomerranking eindtoernooi", "tags": ["ranking"]},
   {"nr": 253, "date": "2026-04-18", "place": 3, "venue": "Jansheren", "event": "Open Kennemerland (koppel met Dave van Geerenstein)", "tags": ["koppel"]},
   {"nr": 254, "date": "2026-05-16", "place": 2, "venue": "Café Sport", "event": "DVK ranking Topklasse eindstand", "tags": ["ranking"]},
+  {"nr": 255, "date": "2026-12-20", "place": 1, "venue": "Café Sport", "event": "Oliebollentoernooi (verliezersronde)", "tags": []},
 ];
